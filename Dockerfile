@@ -14,9 +14,9 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 COPY backend/requirements.txt ./backend/requirements.txt
-RUN pip install --no-cache-dir -r backend/requirements.txt \
-    && pip uninstall -y xgboost \
-    && pip install --no-cache-dir xgboost-cpu==2.1.3
+# Linux xgboost pulls a large NVIDIA NCCL wheel. The CPU package is enough here.
+RUN sed -i 's/^xgboost==.*/xgboost-cpu==2.1.3/' backend/requirements.txt \
+    && pip install --no-cache-dir -r backend/requirements.txt
 
 COPY backend/ ./backend/
 COPY --from=frontend /app/frontend/dist ./frontend/dist
