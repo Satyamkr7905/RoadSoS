@@ -14,7 +14,9 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 COPY backend/requirements.txt ./backend/requirements.txt
-RUN pip install --no-cache-dir -r backend/requirements.txt
+RUN pip install --no-cache-dir -r backend/requirements.txt \
+    && pip uninstall -y xgboost \
+    && pip install --no-cache-dir xgboost-cpu==2.1.3
 
 COPY backend/ ./backend/
 COPY --from=frontend /app/frontend/dist ./frontend/dist
