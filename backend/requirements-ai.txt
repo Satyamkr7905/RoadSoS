@@ -1,0 +1,18 @@
+# Optional heavy AI dependencies — install only if you want real inference.
+# The app falls back to mocked outputs when these are missing, so the demo
+# always runs.
+
+faster-whisper==1.0.3
+ultralytics==8.3.40
+tensorflow==2.18.0
+google-generativeai==0.8.3
+twilio==9.3.7
+
+# Optional: real Firebase Firestore + Realtime DB integration.
+firebase-admin==6.5.0
+
+# Optional: real CrewAI multi-agent orchestration (set USE_CREWAI=true).
+# crewai==0.80.0
+
+# Pillow is needed for real YOLO/CNN image preprocessing.
+pillow==10.4.0

@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 80% -10%, rgba(124, 58, 237, 0.12), transparent),
+    radial-gradient(900px 500px at -10% 100%, rgba(13, 148, 136, 0.1), transparent),
+    #eef2fb;
+  color: #1e293b;
+  font-feature-settings: "cv11", "ss01";
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/80 backdrop-blur-xl border border-slate-200/80 shadow-card;
+  }
+  .card {
+    @apply glass rounded-2xl;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium transition-all
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-gradient-to-r from-accent-rose to-accent-violet text-white shadow-glow
+           hover:scale-[1.02] active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply btn bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+  .nav-link {
+    @apply flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-600 transition-colors
+           hover:bg-slate-100 hover:text-slate-900;
+  }
+  .nav-link.active {
+    @apply bg-white text-slate-900 shadow-sm border border-slate-200;
+  }
+}
+
+/* Leaflet adjustments to match light theme */
+.leaflet-container {
+  background: #e6ecf6;
+  border-radius: 16px;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #ffffff;
+  color: #1e293b;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+.leaflet-control-zoom a {
+  background: #ffffff !important;
+  color: #334155 !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Subtle shimmer skeleton */
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(15, 23, 42, 0.04) 0%,
+    rgba(15, 23, 42, 0.1) 40%,
+    rgba(15, 23, 42, 0.04) 80%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 2.4s linear infinite;
+}

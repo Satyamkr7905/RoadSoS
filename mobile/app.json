@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "RoadSoS",
+    "slug": "roadsos",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "roadsos",
+    "splash": {
+      "backgroundColor": "#eef2fb"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "RoadSoS uses the microphone for voice-based emergency reporting.",
+        "NSLocationWhenInUseUsageDescription": "RoadSoS uses your location to dispatch help to the right place."
+      }
+    },
+    "android": {
+      "permissions": ["RECORD_AUDIO", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": ["expo-location"]
+  }
+}

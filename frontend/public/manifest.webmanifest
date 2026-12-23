@@ -1,0 +1,17 @@
+{
+  "name": "RoadSoS — AI Emergency Response",
+  "short_name": "RoadSoS",
+  "description": "Voice SOS, AI crash analysis, live ambulance tracking and hotspot prediction.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef2fb",
+  "theme_color": "#e11d57",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

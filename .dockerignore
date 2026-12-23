@@ -1,0 +1,13 @@
+.git
+.gitignore
+**/.venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.env
+frontend/dist
+mobile
+docs
+*.md
+start.ps1
+build-submission.ps1

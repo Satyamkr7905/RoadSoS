@@ -1,0 +1,31 @@
+# Secrets
+backend/.env
+.env
+.env.*
+!.env.example
+!backend/.env.example
+**/*adminsdk*.json
+**/*service-account*.json
+**/*credentials*.json
+
+# Python
+backend/.venv/
+.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
